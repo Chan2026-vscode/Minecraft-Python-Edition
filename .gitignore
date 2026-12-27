@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 本地运行时与打包产物
+runtime/
+dist/
+build/
+
+# 本地存档（游戏进度）
+我的世界/saves/
+
+# 系统 / 编辑器文件
+desktop.ini
+.vscode/
+.idea/
+Thumbs.db
