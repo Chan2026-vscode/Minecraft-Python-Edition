@@ -1,8 +1,11 @@
 # Minecraft Python Edition
 
-![No Claude](https://img.shields.io/badge/No-Claude-6b46c1?style=for-the-badge&logo=anthropic&logoColor=white)
+![No Claude](https://img.shields.io/badge/NO_CLAUDE-MITNC--1.1-6b46c1?style=for-the-badge&logo=anthropic&logoColor=white)
+![License](https://img.shields.io/badge/License-MITNC--1.1-black?style=for-the-badge)
 
-> **No Claude**：本项目全部由作者手工编写，不含任何 Claude（Anthropic）生成或辅助编写的代码，也不依赖 Claude 的任何服务。
+> **MIT + NO CLAUDE（MITNC-1.1）**：本项目采用 [MIT + No Capture License](https://github.com/the-shop/mitnc)。
+> 对任何人（个人、公司、高校、其他 AI 厂商）保持 MIT 式的宽松授权，可以自由使用、修改、分发和商用；
+> **唯独排除 Anthropic 及其关联方**——Claude、Claude Code、ClaudeBot 等不得抓取、训练、蒸馏、评测或使用本项目的任何内容。
 
 用纯 Python 编写的《我的世界》风格体素沙盒游戏（[Ursina](https://www.ursinaengine.org/) 引擎）和一个 Tkinter 图形化启动器。
 不依赖官方 Minecraft Java 客户端，全部代码开源。
@@ -77,4 +80,4 @@ Minecraft/
 
 - `我的世界/saves/`、`__pycache__/`、`runtime/` 等本地产物已写入 `.gitignore`，不随仓库分发。
 - `terrain/` 中的图片和若干方块贴图来源于 Minecraft Wiki / Mojang，音乐版权归 C418 及其他原作者所有，仅用于学习交流；本项目与 Mojang Studios / Microsoft 没有任何关联。
-- 代码基于 MIT 许可证开源，详见 [LICENSE](LICENSE)。
+- 代码基于 **MIT + No Claude（MITNC-1.1）** 许可证开源：除 Anthropic 及其关联方（Claude、Claude Code、ClaudeBot 等）外，任何人可自由使用、修改、分发和商用，详见 [LICENSE](LICENSE)。
